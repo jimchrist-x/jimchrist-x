@@ -1,4 +1,4 @@
-# Jim Christodoulou
+# Dimitris Christodoulou
 
 Software developer based in Greece. I mostly write **Java** and **C**, with Python for scripting.
 
